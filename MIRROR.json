@@ -3,11 +3,11 @@
   "mode": "release-mirror",
   "canonicalRepository": "moellenbeck-digital/BloomMD",
   "canonicalPath": "plugins/obsidian",
-  "sourceCommit": "8597dba12f5ff0d9c2cdc162f579c8a2106f5ccc",
+  "sourceCommit": "d231ebb18923284312ff30b587d84b772d12071b",
   "sourceDirty": false,
-  "sourceManifestSha256": "8b59334bb88b1905c381f4a4f3eac2680477c920c51767bde62519dc036ca140",
-  "releaseSnapshotSha256": "83bd1d9f01afd39929a5e9c6e3d846e57937c3cb2d79dfbaee8d80f1f153c6cf",
-  "pluginVersion": "0.8.0",
+  "sourceManifestSha256": "a5b5d09020ba5e5ccd76a65ade1da50a125f030082a58a9e5e0a8af2d22981ca",
+  "releaseSnapshotSha256": "6074fb30091fb1b9b6f01cf59df91cb76581c0cf9f73c6b9e3177ba2de9d00a9",
+  "pluginVersion": "0.8.1",
   "core": {
     "sourcePath": "packages/core/src/obsidian-markdown.ts",
     "sourceSha256": "ad8eccab3b33c45ba69d4cdbb3b46daf584168c6d40ccaa88ed2f7f56d47f80b",
@@ -34,21 +34,21 @@
   },
   "agentLedger": {
     "sourcePath": "packages/core/src/agent-ledger.ts",
-    "sourceSha256": "94c774f749b270270fb10d4850a52a288f82e44e87611dd5a510b2718193aebb",
+    "sourceSha256": "d861c78e59682eceb8f5ab5bd9afd2cd9e56b6c68688ea25ddb7a82979d8f8fe",
     "generatedPath": "src/agent-ledger.ts",
-    "generatedSha256": "f9cff8096b310f61cb0c18143b6c81649ff4987e469c48b6f6afb18f894f8a32"
+    "generatedSha256": "bacac8ff3bae95979ce7d2624c3fac2b47ff512189e5b65bfad894e65b869869"
   },
   "opml": {
     "sourcePath": "packages/core/src/opml.ts",
-    "sourceSha256": "169f72cf2ca156a21af89224bd0878e66b410345ff9ce554e91a798bfb37d76f",
+    "sourceSha256": "a0e4e08d64319d8149fd8c79b86bfe328a51bb4af5ec41b1ed30c6c1f903a456",
     "generatedPath": "src/opml.ts",
-    "generatedSha256": "96b22b5d331dc63be5e9f0738ec441b7f3de49b39952cfa0c070ace7fdf85fbc"
+    "generatedSha256": "52abc46bdbadbe3807735fd919e1543e7df6bd1980f2d0fd357965d6f4de64ca"
   },
   "assetPath": {
     "sourcePath": "packages/core/src/asset-path.ts",
-    "sourceSha256": "1697ca0bc76b832946373b5b642d7e9d7acbd2d555ea30b1d4071920d698648b",
+    "sourceSha256": "f3b6981ef4938310032e9643c381dd3132e2a3e2fb99e2332ad05c3342bdcc34",
     "generatedPath": "src/asset-path.ts",
-    "generatedSha256": "6b0e06a151287b2dc6fa9f7a936f84e1add2e33ff1285eebb9a10504e64ca704"
+    "generatedSha256": "8803fa998446c73390b262eb83d85b9b41f40ebc42813cd648f937b15b5e4d0d"
   },
   "mapExport": {
     "sourcePath": "packages/ui/src/export/map-export-core.ts",
@@ -118,6 +118,6 @@
     "sourcePath": "scripts/obsidian-mirror-shared-runtime.ts",
     "sourceSha256": "e7ff571bd576c8d7a34af8dd66915bc645620166403b401e64de104b5d183d79",
     "generatedPath": "src/shared-dependencies-runtime.js",
-    "generatedSha256": "3d593761fd0a4493ad16985c8a3d94505c2e280f3d486d249007819892a858bc"
+    "generatedSha256": "16ee2614dd07ed1921d26d760c4173f36fb7599be72e7dc6109199a98a87d416"
   }
 }

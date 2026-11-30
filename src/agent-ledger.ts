@@ -1,7 +1,7 @@
 /**
  * GENERATED FILE — DO NOT EDIT.
  * Snapshot of packages/core/src/agent-ledger.ts by the BloomMD mirror sync.
- * Source SHA-256: 94c774f749b270270fb10d4850a52a288f82e44e87611dd5a510b2718193aebb
+ * Source SHA-256: d861c78e59682eceb8f5ab5bd9afd2cd9e56b6c68688ea25ddb7a82979d8f8fe
  */
 /**
  * The agent's state next to a knowledge target (`.bloommd/` in a vault): rights (`agent.json`),
@@ -142,6 +142,20 @@ const CLOUD_TITLE_SEPARATOR = " – ";
 export function cloudAreaOf(filename: string): string {
   const prefix = filename.indexOf(CLOUD_TITLE_SEPARATOR) > 0 ? filename.slice(0, filename.indexOf(CLOUD_TITLE_SEPARATOR)) : "";
   return prefix.split(CLOUD_AREA_SEPARATOR).map((segment) => segment.trim()).filter(Boolean).join("/");
+}
+
+/**
+ * A path-style name for the cloud ("Team/ops/Übersicht.md") in the stored spelling ("Team › ops – Übersicht.md"):
+ * the segments before the last "/" are the area, the last one is the title. Empty segments and edge whitespace drop out;
+ * a name without "/" stays as it is. Run it before sanitizeMarkdownFilename, which would turn "/" into "-" and lose the area.
+ */
+export function cloudFilenameFromPath(filename: string): string {
+  if (!filename.includes("/")) return filename;
+  const parts = filename.split("/").map((part) => part.trim());
+  const title = parts.pop() ?? "";
+  if (!title) return filename;
+  const area = parts.filter(Boolean);
+  return area.length ? `${area.join(CLOUD_AREA_SEPARATOR)}${CLOUD_TITLE_SEPARATOR}${title}` : title;
 }
 
 /** The parts of an area path ("Learnings/dev-team"), without empty parts. */

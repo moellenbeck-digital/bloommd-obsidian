@@ -1,7 +1,7 @@
 /**
  * GENERATED FILE — DO NOT EDIT.
  * Snapshot of packages/core/src/asset-path.ts by the BloomMD mirror sync.
- * Source SHA-256: 1697ca0bc76b832946373b5b642d7e9d7acbd2d555ea30b1d4071920d698648b
+ * Source SHA-256: f3b6981ef4938310032e9643c381dd3132e2a3e2fb99e2332ad05c3342bdcc34
  */
 /**
  * Resolution of image and attachment references inside a note.
@@ -42,7 +42,7 @@ export type ImageRefSyntax = "markdown" | "wiki";
 
 const REMOTE_PATTERN = /^(https?:\/\/|blob:|data:image\/)/i;
 const SCHEME_PATTERN = /^[A-Za-z][A-Za-z0-9+.-]*:/;
-// eslint-disable-next-line no-control-regex
+// eslint-disable-next-line no-control-regex -- Reject control characters in file paths before accessing the vault.
 const CONTROL_CHARACTERS = /[\u0000-\u001f\u007f]/;
 
 export function imageExtension(path: string): string | null {

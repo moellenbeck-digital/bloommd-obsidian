@@ -1,7 +1,7 @@
 /**
  * GENERATED FILE — DO NOT EDIT.
  * Snapshot of packages/core/src/opml.ts by the BloomMD mirror sync.
- * Source SHA-256: 169f72cf2ca156a21af89224bd0878e66b410345ff9ce554e91a798bfb37d76f
+ * Source SHA-256: a0e4e08d64319d8149fd8c79b86bfe328a51bb4af5ec41b1ed30c6c1f903a456
  */
 import type { MindMapDocument, MindMapNode } from "./core-types";
 import { MAX_HEADING_LEVEL } from "./core-types";
@@ -50,7 +50,7 @@ const MAX_OUTLINES = 100_000;
 // ---------------------------------------------------------------------------------------------
 
 // XML 1.0 forbids most control characters even as references; they would make the file unreadable.
-// eslint-disable-next-line no-control-regex
+// eslint-disable-next-line no-control-regex -- Strip characters forbidden by XML 1.0 so exported OPML remains readable.
 const INVALID_XML_CHARS = /[\u0000-\u0008\u000B\u000C\u000E-\u001F￾￿]/g;
 
 function escapeXml(value: string, attribute: boolean): string {
